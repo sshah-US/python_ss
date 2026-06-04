@@ -1,0 +1,301 @@
+customer_id,customer_name,email,customer_state,customer_age,age_group,customer_rating,rating_category
+CUST225,Andrew Lewis,andrew.lewis@example.com,CA,74,Senior,2.5,Average
+CUST154,Karen Lewis,karen.lewis@example.com,GA,42,Adult,2.5,Average
+CUST743,Sarah Clark,sarah.clark@example.com,MO,22,Young Adult,5.0,Excellent
+CUST157,Barbara Lee,barbara.lee@example.com,TN,65,Senior,4.0,Good
+CUST254,Jennifer Williams,jennifer.williams@example.com,MD,48,Middle Age,1.5,Poor
+CUST725,James Williams,james.williams@example.com,NY,40,Adult,4.5,Excellent
+CUST870,Lisa Thomas,lisa.thomas@example.com,MD,60,Middle Age,3.0,Average
+CUST348,Lisa Moore,lisa.moore@example.com,VA,47,Middle Age,1.5,Poor
+CUST276,Patricia Thompson,patricia.thompson@example.com,PA,55,Middle Age,3.5,Good
+CUST211,Betty Clark,betty.clark@example.com,VA,39,Adult,2.0,Poor
+CUST789,Nancy Miller,nancy.miller@example.com,PA,24,Young Adult,3.0,Average
+CUST986,Nancy Smith,nancy.smith@example.com,WA,73,Senior,1.5,Poor
+CUST808,Andrew Taylor,andrew.taylor@example.com,NJ,52,Middle Age,3.5,Good
+CUST596,Susan Rodriguez,susan.rodriguez@example.com,TX,30,Young Adult,3.0,Average
+CUST780,Emma Clark,emma.clark@example.com,TN,72,Senior,2.0,Poor
+CUST194,John Thompson,john.thompson@example.com,TX,49,Middle Age,1.5,Poor
+CUST400,Jessica Taylor,jessica.taylor@example.com,MD,19,Young Adult,3.0,Average
+CUST679,Andrew Jackson,andrew.jackson@example.com,WA,62,Senior,3.0,Average
+CUST520,Barbara Garcia,barbara.garcia@example.com,IL,39,Adult,3.0,Average
+CUST659,Linda Lee,linda.lee@example.com,WA,25,Young Adult,3.5,Good
+CUST160,Emma Martin,emma.martin@example.com,TX,59,Middle Age,5.0,Excellent
+CUST471,Patricia Anderson,patricia.anderson@example.com,CA,38,Adult,5.0,Excellent
+CUST571,Jessica Ramirez,jessica.ramirez@example.com,MD,23,Young Adult,4.0,Good
+CUST942,Betty Davis,betty.davis@example.com,MD,66,Senior,5.0,Excellent
+CUST634,Emma Lee,emma.lee@example.com,IN,49,Middle Age,4.0,Good
+CUST822,Thomas White,thomas.white@example.com,IN,20,Young Adult,4.5,Excellent
+CUST526,Daniel Anderson,daniel.anderson@example.com,MI,35,Adult,2.5,Average
+CUST201,Jessica Rodriguez,jessica.rodriguez@example.com,MO,65,Senior,4.5,Excellent
+CUST622,Patricia Thomas,patricia.thomas@example.com,MO,65,Senior,5.0,Excellent
+CUST278,Jennifer Harris,jennifer.harris@example.com,NC,39,Adult,5.0,Excellent
+CUST615,Emma Johnson,emma.johnson@example.com,NY,31,Adult,2.0,Poor
+CUST704,David Williams,david.williams@example.com,WI,70,Senior,3.0,Average
+CUST828,Nancy Moore,nancy.moore@example.com,MO,37,Adult,3.0,Average
+CUST282,Karen Thompson,karen.thompson@example.com,CA,40,Adult,4.5,Excellent
+CUST717,Sarah Lewis,sarah.lewis@example.com,TX,54,Middle Age,1.0,Poor
+CUST339,Lisa Moore,lisa.moore@example.com,MD,51,Middle Age,1.5,Poor
+CUST401,John Martinez,john.martinez@example.com,AZ,22,Young Adult,5.0,Excellent
+CUST703,Jennifer Martin,jennifer.martin@example.com,MA,31,Adult,3.0,Average
+CUST585,Betty Jones,betty.jones@example.com,NJ,71,Senior,3.5,Good
+CUST589,Linda Martinez,linda.martinez@example.com,GA,40,Adult,3.0,Average
+CUST898,William Perez,william.perez@example.com,VA,61,Senior,4.5,Excellent
+CUST763,Michael Miller,michael.miller@example.com,FL,42,Adult,3.0,Average
+CUST317,Karen Anderson,karen.anderson@example.com,AZ,22,Young Adult,4.5,Excellent
+CUST666,Susan Wilson,susan.wilson@example.com,CA,30,Young Adult,3.0,Average
+CUST853,Betty Harris,betty.harris@example.com,TX,55,Middle Age,1.5,Poor
+CUST515,Karen Jones,karen.jones@example.com,TN,70,Senior,3.0,Average
+CUST754,James Johnson,james.johnson@example.com,WI,22,Young Adult,1.5,Poor
+CUST240,Jennifer Perez,jennifer.perez@example.com,IL,34,Adult,2.5,Average
+CUST767,John Rodriguez,john.rodriguez@example.com,WI,70,Senior,3.5,Good
+CUST491,Barbara Jackson,barbara.jackson@example.com,AZ,52,Middle Age,3.0,Average
+CUST364,Robert Johnson,robert.johnson@example.com,OH,38,Adult,3.0,Average
+CUST124,Paul Smith,paul.smith@example.com,GA,18,Teen,2.0,Poor
+CUST461,Emma Jackson,emma.jackson@example.com,MD,31,Adult,3.0,Average
+CUST118,Lisa Thomas,lisa.thomas@example.com,NJ,19,Young Adult,1.0,Poor
+CUST666,Robert Moore,robert.moore@example.com,MI,46,Middle Age,3.0,Average
+CUST190,Thomas Williams,thomas.williams@example.com,GA,28,Young Adult,2.0,Poor
+CUST945,Richard Ramirez,richard.ramirez@example.com,IL,69,Senior,1.5,Poor
+CUST273,Jennifer Martinez,jennifer.martinez@example.com,MI,74,Senior,1.5,Poor
+CUST200,John Rodriguez,john.rodriguez@example.com,IN,63,Senior,2.0,Poor
+CUST318,David Johnson,david.johnson@example.com,NY,40,Adult,3.0,Average
+CUST229,Robert White,robert.white@example.com,NJ,39,Adult,2.0,Poor
+CUST329,Robert Rodriguez,robert.rodriguez@example.com,PA,45,Adult,1.5,Poor
+CUST813,Mark Miller,mark.miller@example.com,NY,36,Adult,1.5,Poor
+CUST778,Thomas Jones,thomas.jones@example.com,MI,33,Adult,4.5,Excellent
+CUST883,Linda Lewis,linda.lewis@example.com,NJ,35,Adult,1.5,Poor
+CUST996,Richard Jones,richard.jones@example.com,TX,27,Young Adult,3.5,Good
+CUST899,Daniel Brown,daniel.brown@example.com,TX,59,Middle Age,1.5,Poor
+CUST602,Paul Lee,paul.lee@example.com,IN,69,Senior,3.0,Average
+CUST456,Jennifer Davis,jennifer.davis@example.com,GA,45,Adult,3.0,Average
+CUST703,Mark Davis,mark.davis@example.com,VA,65,Senior,2.0,Poor
+CUST984,Daniel Moore,daniel.moore@example.com,VA,53,Middle Age,5.0,Excellent
+CUST339,Steven Smith,steven.smith@example.com,FL,72,Senior,1.5,Poor
+CUST949,Barbara Wilson,barbara.wilson@example.com,TX,28,Young Adult,4.5,Excellent
+CUST478,Andrew Moore,andrew.moore@example.com,FL,70,Senior,3.0,Average
+CUST216,Emma Smith,emma.smith@example.com,MA,55,Middle Age,5.0,Excellent
+CUST821,William Jones,william.jones@example.com,MD,42,Adult,4.0,Good
+CUST503,Patricia Martinez,patricia.martinez@example.com,CA,72,Senior,2.0,Poor
+CUST349,Nancy Jones,nancy.jones@example.com,NY,43,Adult,3.5,Good
+CUST710,Linda Clark,linda.clark@example.com,NY,35,Adult,2.0,Poor
+CUST274,Charles Wilson,charles.wilson@example.com,MI,56,Middle Age,1.5,Poor
+CUST536,Robert Sanchez,robert.sanchez@example.com,MA,28,Young Adult,3.0,Average
+CUST754,Linda Lee,linda.lee@example.com,MI,56,Middle Age,3.0,Average
+CUST590,James Williams,james.williams@example.com,AZ,73,Senior,2.5,Average
+CUST272,Jennifer Williams,jennifer.williams@example.com,AZ,42,Adult,5.0,Excellent
+CUST396,Mark Lewis,mark.lewis@example.com,NC,53,Middle Age,4.0,Good
+CUST290,Barbara Jackson,barbara.jackson@example.com,MI,63,Senior,4.0,Good
+CUST904,Mark Jackson,mark.jackson@example.com,WA,38,Adult,2.0,Poor
+CUST928,Steven Davis,steven.davis@example.com,MO,71,Senior,3.5,Good
+CUST569,Jane Jackson,jane.jackson@example.com,MO,39,Adult,1.0,Poor
+CUST642,Robert Moore,robert.moore@example.com,IN,66,Senior,3.5,Good
+CUST291,William Clark,william.clark@example.com,IN,53,Middle Age,5.0,Excellent
+CUST497,Jennifer Harris,jennifer.harris@example.com,TX,71,Senior,2.0,Poor
+CUST461,Maria Williams,maria.williams@example.com,TX,24,Young Adult,4.0,Good
+CUST672,Richard Ramirez,richard.ramirez@example.com,TN,71,Senior,3.5,Good
+CUST536,Steven Williams,steven.williams@example.com,CA,38,Adult,3.0,Average
+CUST107,Robert Jones,robert.jones@example.com,NJ,53,Middle Age,3.0,Average
+CUST489,Nancy Martinez,nancy.martinez@example.com,NC,48,Middle Age,4.5,Excellent
+CUST119,James Moore,james.moore@example.com,MA,40,Adult,5.0,Excellent
+CUST648,Michael Martin,michael.martin@example.com,GA,65,Senior,1.5,Poor
+CUST871,Betty Lee,betty.lee@example.com,CA,49,Middle Age,2.0,Poor
+CUST178,David Martin,david.martin@example.com,PA,51,Middle Age,3.0,Average
+CUST362,Andrew Taylor,andrew.taylor@example.com,CA,71,Senior,4.5,Excellent
+CUST587,David Williams,david.williams@example.com,IN,67,Senior,3.0,Average
+CUST104,Daniel Garcia,daniel.garcia@example.com,WA,59,Middle Age,4.5,Excellent
+CUST759,Linda Anderson,linda.anderson@example.com,CA,60,Middle Age,2.5,Average
+CUST450,Robert Miller,robert.miller@example.com,WI,34,Adult,3.5,Good
+CUST650,Lisa Moore,lisa.moore@example.com,IL,25,Young Adult,3.0,Average
+CUST189,Betty Smith,betty.smith@example.com,NY,58,Middle Age,2.5,Average
+CUST583,Linda Martin,linda.martin@example.com,MA,60,Middle Age,5.0,Excellent
+CUST634,John Taylor,john.taylor@example.com,MD,46,Middle Age,3.0,Average
+CUST714,William Davis,william.davis@example.com,WI,67,Senior,4.0,Good
+CUST182,Andrew Ramirez,andrew.ramirez@example.com,MD,50,Middle Age,2.5,Average
+CUST749,Michael Martinez,michael.martinez@example.com,GA,45,Adult,2.5,Average
+CUST395,John Rodriguez,john.rodriguez@example.com,MO,38,Adult,4.5,Excellent
+CUST957,Jennifer Wilson,jennifer.wilson@example.com,VA,21,Young Adult,2.5,Average
+CUST650,Patricia Ramirez,patricia.ramirez@example.com,TN,51,Middle Age,4.5,Excellent
+CUST364,Maria Jones,maria.jones@example.com,MA,34,Adult,1.0,Poor
+CUST766,James Lewis,james.lewis@example.com,CA,75,Senior,5.0,Excellent
+CUST895,Charles Smith,charles.smith@example.com,WI,45,Adult,3.5,Good
+CUST857,Richard Moore,richard.moore@example.com,WA,24,Young Adult,4.5,Excellent
+CUST534,Charles Jackson,charles.jackson@example.com,CA,19,Young Adult,4.0,Good
+CUST947,Richard Robinson,richard.robinson@example.com,VA,41,Adult,2.5,Average
+CUST823,Michael Taylor,michael.taylor@example.com,MD,61,Senior,5.0,Excellent
+CUST370,James Moore,james.moore@example.com,MO,74,Senior,4.0,Good
+CUST383,Betty Martinez,betty.martinez@example.com,VA,61,Senior,4.5,Excellent
+CUST150,Maria Thomas,maria.thomas@example.com,MI,32,Adult,3.0,Average
+CUST117,William Lewis,william.lewis@example.com,NY,73,Senior,2.0,Poor
+CUST733,William Johnson,william.johnson@example.com,MA,49,Middle Age,2.5,Average
+CUST493,Jessica Jackson,jessica.jackson@example.com,NC,66,Senior,3.0,Average
+CUST636,Sarah Martin,sarah.martin@example.com,AZ,75,Senior,2.0,Poor
+CUST148,William Davis,william.davis@example.com,WI,44,Adult,1.0,Poor
+CUST228,Thomas Martin,thomas.martin@example.com,MI,58,Middle Age,3.0,Average
+CUST195,Susan Martinez,susan.martinez@example.com,FL,23,Young Adult,1.0,Poor
+CUST392,Jennifer Davis,jennifer.davis@example.com,PA,19,Young Adult,1.5,Poor
+CUST695,Emma Harris,emma.harris@example.com,OH,51,Middle Age,4.5,Excellent
+CUST684,William Lee,william.lee@example.com,FL,51,Middle Age,1.0,Poor
+CUST528,Sarah Thompson,sarah.thompson@example.com,VA,22,Young Adult,2.0,Poor
+CUST369,Thomas Johnson,thomas.johnson@example.com,WA,38,Adult,5.0,Excellent
+CUST281,Patricia White,patricia.white@example.com,GA,28,Young Adult,1.0,Poor
+CUST463,Karen Moore,karen.moore@example.com,FL,63,Senior,3.0,Average
+CUST676,Linda Lewis,linda.lewis@example.com,CA,50,Middle Age,2.5,Average
+CUST919,Lisa Smith,lisa.smith@example.com,CA,59,Middle Age,1.5,Poor
+CUST558,Steven White,steven.white@example.com,WI,23,Young Adult,5.0,Excellent
+CUST230,Daniel Harris,daniel.harris@example.com,TX,53,Middle Age,2.0,Poor
+CUST265,David Sanchez,david.sanchez@example.com,PA,68,Senior,1.5,Poor
+CUST808,Lisa Wilson,lisa.wilson@example.com,MA,42,Adult,2.5,Average
+CUST214,Linda Robinson,linda.robinson@example.com,TN,61,Senior,1.5,Poor
+CUST679,John Ramirez,john.ramirez@example.com,MD,22,Young Adult,4.5,Excellent
+CUST661,William Davis,william.davis@example.com,VA,34,Adult,5.0,Excellent
+CUST466,Betty Lee,betty.lee@example.com,NC,62,Senior,3.5,Good
+CUST685,John White,john.white@example.com,MO,67,Senior,4.0,Good
+CUST106,Richard White,richard.white@example.com,AZ,64,Senior,1.5,Poor
+CUST411,Jennifer Ramirez,jennifer.ramirez@example.com,TX,62,Senior,1.5,Poor
+CUST724,Karen Clark,karen.clark@example.com,MA,34,Adult,4.0,Good
+CUST457,Andrew Moore,andrew.moore@example.com,VA,72,Senior,4.5,Excellent
+CUST528,Barbara Johnson,barbara.johnson@example.com,NY,18,Teen,4.5,Excellent
+CUST275,Michael Sanchez,michael.sanchez@example.com,IN,69,Senior,1.5,Poor
+CUST691,James Taylor,james.taylor@example.com,MD,51,Middle Age,1.5,Poor
+CUST348,Sarah Davis,sarah.davis@example.com,CA,54,Middle Age,3.0,Average
+CUST676,Charles Jackson,charles.jackson@example.com,MO,74,Senior,2.5,Average
+CUST212,Patricia Smith,patricia.smith@example.com,WA,23,Young Adult,3.0,Average
+CUST602,Susan Anderson,susan.anderson@example.com,MO,36,Adult,4.5,Excellent
+CUST264,David Garcia,david.garcia@example.com,GA,61,Senior,4.5,Excellent
+CUST941,Andrew Brown,andrew.brown@example.com,WI,44,Adult,5.0,Excellent
+CUST719,James Lee,james.lee@example.com,WI,45,Adult,3.0,Average
+CUST978,Maria Martin,maria.martin@example.com,FL,34,Adult,1.0,Poor
+CUST299,David Jones,david.jones@example.com,CA,23,Young Adult,1.0,Poor
+CUST572,Linda Johnson,linda.johnson@example.com,TX,69,Senior,3.5,Good
+CUST380,Patricia White,patricia.white@example.com,WI,73,Senior,3.0,Average
+CUST107,Charles Harris,charles.harris@example.com,VA,21,Young Adult,1.0,Poor
+CUST648,Andrew Anderson,andrew.anderson@example.com,FL,48,Middle Age,2.5,Average
+CUST740,James Martinez,james.martinez@example.com,MO,34,Adult,4.5,Excellent
+CUST975,Charles White,charles.white@example.com,OH,48,Middle Age,3.0,Average
+CUST877,Patricia Davis,patricia.davis@example.com,MA,56,Middle Age,4.5,Excellent
+CUST728,Paul Williams,paul.williams@example.com,GA,39,Adult,1.0,Poor
+CUST651,Robert Brown,robert.brown@example.com,IL,57,Middle Age,5.0,Excellent
+CUST416,Jennifer Harris,jennifer.harris@example.com,TN,52,Middle Age,4.5,Excellent
+CUST470,Susan Lewis,susan.lewis@example.com,NY,68,Senior,5.0,Excellent
+CUST582,Betty Davis,betty.davis@example.com,IN,53,Middle Age,5.0,Excellent
+CUST233,Sarah Robinson,sarah.robinson@example.com,MI,45,Adult,3.0,Average
+CUST540,Betty Miller,betty.miller@example.com,TX,52,Middle Age,1.5,Poor
+CUST675,Steven Perez,steven.perez@example.com,MI,40,Adult,2.5,Average
+CUST869,Thomas Lewis,thomas.lewis@example.com,OH,35,Adult,1.5,Poor
+CUST853,Susan Garcia,susan.garcia@example.com,OH,25,Young Adult,5.0,Excellent
+CUST571,Robert Jackson,robert.jackson@example.com,MO,64,Senior,4.0,Good
+CUST125,Mark Martinez,mark.martinez@example.com,MD,47,Middle Age,1.0,Poor
+CUST434,Jennifer Davis,jennifer.davis@example.com,TX,45,Adult,3.0,Average
+CUST710,William Sanchez,william.sanchez@example.com,MA,64,Senior,4.5,Excellent
+CUST488,John Robinson,john.robinson@example.com,NC,26,Young Adult,5.0,Excellent
+CUST670,Jessica Martinez,jessica.martinez@example.com,NC,47,Middle Age,5.0,Excellent
+CUST377,James Lee,james.lee@example.com,MI,60,Middle Age,3.0,Average
+CUST336,James Jackson,james.jackson@example.com,NY,34,Adult,2.5,Average
+CUST983,Jessica Smith,jessica.smith@example.com,CA,42,Adult,4.0,Good
+CUST792,James Wilson,james.wilson@example.com,AZ,44,Adult,2.5,Average
+CUST442,John Taylor,john.taylor@example.com,IN,51,Middle Age,2.5,Average
+CUST396,John Thomas,john.thomas@example.com,GA,23,Young Adult,2.5,Average
+CUST243,Betty Davis,betty.davis@example.com,AZ,40,Adult,1.0,Poor
+CUST667,Karen Sanchez,karen.sanchez@example.com,NC,48,Middle Age,4.5,Excellent
+CUST952,Sarah Williams,sarah.williams@example.com,MA,59,Middle Age,3.0,Average
+CUST645,Jessica Lee,jessica.lee@example.com,WA,62,Senior,4.5,Excellent
+CUST972,Patricia Taylor,patricia.taylor@example.com,IL,39,Adult,1.5,Poor
+CUST754,Paul Williams,paul.williams@example.com,IN,42,Adult,2.5,Average
+CUST437,John Ramirez,john.ramirez@example.com,MA,46,Middle Age,4.5,Excellent
+CUST765,Karen Moore,karen.moore@example.com,TN,60,Middle Age,2.5,Average
+CUST258,James Robinson,james.robinson@example.com,WI,18,Teen,1.5,Poor
+CUST314,Linda Anderson,linda.anderson@example.com,OH,49,Middle Age,2.5,Average
+CUST996,Paul Robinson,paul.robinson@example.com,PA,60,Middle Age,4.0,Good
+CUST882,Thomas Ramirez,thomas.ramirez@example.com,GA,64,Senior,1.0,Poor
+CUST678,William Johnson,william.johnson@example.com,CA,41,Adult,2.0,Poor
+CUST592,Emma Smith,emma.smith@example.com,VA,62,Senior,4.0,Good
+CUST909,Betty Davis,betty.davis@example.com,OH,74,Senior,1.5,Poor
+CUST107,Charles Williams,charles.williams@example.com,MO,45,Adult,2.5,Average
+CUST173,Betty Lewis,betty.lewis@example.com,FL,44,Adult,2.0,Poor
+CUST465,William Davis,william.davis@example.com,MD,32,Adult,5.0,Excellent
+CUST503,Barbara Sanchez,barbara.sanchez@example.com,TX,60,Middle Age,3.0,Average
+CUST656,Nancy Ramirez,nancy.ramirez@example.com,MA,59,Middle Age,3.0,Average
+CUST610,James Lewis,james.lewis@example.com,MA,50,Middle Age,3.0,Average
+CUST366,Michael Anderson,michael.anderson@example.com,OH,52,Middle Age,2.0,Poor
+CUST976,Daniel Perez,daniel.perez@example.com,AZ,32,Adult,1.5,Poor
+CUST348,Steven Miller,steven.miller@example.com,TX,33,Adult,1.5,Poor
+CUST790,Jennifer Ramirez,jennifer.ramirez@example.com,OH,33,Adult,3.5,Good
+CUST728,Susan Thompson,susan.thompson@example.com,MI,70,Senior,5.0,Excellent
+CUST593,Andrew Jackson,andrew.jackson@example.com,CA,75,Senior,3.0,Average
+CUST484,William Taylor,william.taylor@example.com,FL,48,Middle Age,1.0,Poor
+CUST374,Robert Jones,robert.jones@example.com,IL,41,Adult,2.5,Average
+CUST510,John Thompson,john.thompson@example.com,WI,46,Middle Age,2.5,Average
+CUST244,Steven Johnson,steven.johnson@example.com,AZ,33,Adult,3.5,Good
+CUST203,Robert Anderson,robert.anderson@example.com,GA,30,Young Adult,4.5,Excellent
+CUST532,John Williams,john.williams@example.com,MO,54,Middle Age,3.5,Good
+CUST570,Patricia Taylor,patricia.taylor@example.com,GA,63,Senior,3.0,Average
+CUST184,Steven Lewis,steven.lewis@example.com,VA,55,Middle Age,1.5,Poor
+CUST817,Nancy Sanchez,nancy.sanchez@example.com,NC,44,Adult,3.0,Average
+CUST286,Nancy Clark,nancy.clark@example.com,NC,48,Middle Age,4.0,Good
+CUST886,Sarah Perez,sarah.perez@example.com,NY,52,Middle Age,3.0,Average
+CUST641,Andrew Clark,andrew.clark@example.com,NY,51,Middle Age,3.0,Average
+CUST328,Paul Martinez,paul.martinez@example.com,IL,30,Young Adult,3.0,Average
+CUST732,Sarah Martinez,sarah.martinez@example.com,PA,28,Young Adult,5.0,Excellent
+CUST157,Richard Moore,richard.moore@example.com,WA,49,Middle Age,1.5,Poor
+CUST381,Andrew Lee,andrew.lee@example.com,WA,67,Senior,4.0,Good
+CUST602,Karen Clark,karen.clark@example.com,TX,67,Senior,4.5,Excellent
+CUST394,John Perez,john.perez@example.com,MO,72,Senior,2.0,Poor
+CUST939,Jennifer Moore,jennifer.moore@example.com,VA,60,Middle Age,3.0,Average
+CUST435,Sarah Sanchez,sarah.sanchez@example.com,WA,48,Middle Age,5.0,Excellent
+CUST168,Paul Perez,paul.perez@example.com,VA,74,Senior,3.0,Average
+CUST312,Patricia Jackson,patricia.jackson@example.com,AZ,28,Young Adult,3.5,Good
+CUST896,Lisa Davis,lisa.davis@example.com,IL,41,Adult,1.5,Poor
+CUST536,John Clark,john.clark@example.com,VA,46,Middle Age,5.0,Excellent
+CUST331,Lisa Jones,lisa.jones@example.com,GA,46,Middle Age,3.0,Average
+CUST666,Michael Robinson,michael.robinson@example.com,TN,34,Adult,4.5,Excellent
+CUST306,Mark Robinson,mark.robinson@example.com,MI,60,Middle Age,3.0,Average
+CUST628,James Moore,james.moore@example.com,CA,23,Young Adult,2.0,Poor
+CUST769,Karen Clark,karen.clark@example.com,IN,68,Senior,2.5,Average
+CUST149,Jessica Jones,jessica.jones@example.com,WI,54,Middle Age,4.0,Good
+CUST135,Barbara Moore,barbara.moore@example.com,NC,55,Middle Age,5.0,Excellent
+CUST198,Betty Taylor,betty.taylor@example.com,TN,34,Adult,2.0,Poor
+CUST868,Nancy Rodriguez,nancy.rodriguez@example.com,PA,46,Middle Age,3.0,Average
+CUST901,Jessica Lee,jessica.lee@example.com,OH,56,Middle Age,2.5,Average
+CUST693,John White,john.white@example.com,IN,74,Senior,3.0,Average
+CUST924,Nancy Williams,nancy.williams@example.com,AZ,35,Adult,2.5,Average
+CUST915,Charles Harris,charles.harris@example.com,FL,32,Adult,3.5,Good
+CUST250,Linda Martinez,linda.martinez@example.com,IL,62,Senior,5.0,Excellent
+CUST801,Nancy Lewis,nancy.lewis@example.com,AZ,57,Middle Age,3.0,Average
+CUST365,Susan Martinez,susan.martinez@example.com,IN,22,Young Adult,3.5,Good
+CUST572,Michael Moore,michael.moore@example.com,NC,29,Young Adult,3.0,Average
+CUST963,Andrew Davis,andrew.davis@example.com,IN,47,Middle Age,2.0,Poor
+CUST792,Lisa Wilson,lisa.wilson@example.com,NC,70,Senior,1.5,Poor
+CUST480,Patricia Brown,patricia.brown@example.com,GA,36,Adult,1.5,Poor
+CUST759,Patricia Moore,patricia.moore@example.com,NY,51,Middle Age,1.0,Poor
+CUST981,Maria Thomas,maria.thomas@example.com,MO,50,Middle Age,2.5,Average
+CUST949,Paul Brown,paul.brown@example.com,OH,57,Middle Age,3.0,Average
+CUST774,Sarah Johnson,sarah.johnson@example.com,MO,32,Adult,4.0,Good
+CUST203,John Harris,john.harris@example.com,TN,26,Young Adult,1.0,Poor
+CUST454,Michael Jackson,michael.jackson@example.com,IL,41,Adult,1.5,Poor
+CUST408,Jennifer Anderson,jennifer.anderson@example.com,IN,44,Adult,3.0,Average
+CUST773,Maria Smith,maria.smith@example.com,WI,21,Young Adult,3.5,Good
+CUST704,Emma Ramirez,emma.ramirez@example.com,IN,72,Senior,3.0,Average
+CUST657,James Wilson,james.wilson@example.com,MD,75,Senior,5.0,Excellent
+CUST565,David Taylor,david.taylor@example.com,VA,39,Adult,2.0,Poor
+CUST958,Daniel Perez,daniel.perez@example.com,IN,75,Senior,2.5,Average
+CUST725,Barbara Harris,barbara.harris@example.com,IN,51,Middle Age,4.5,Excellent
+CUST635,Steven Garcia,steven.garcia@example.com,MI,44,Adult,1.0,Poor
+CUST223,Richard Smith,richard.smith@example.com,TX,58,Middle Age,3.0,Average
+CUST253,Mark Garcia,mark.garcia@example.com,WI,60,Middle Age,4.5,Excellent
+CUST595,Andrew Martin,andrew.martin@example.com,CA,31,Adult,3.5,Good
+CUST155,Karen Miller,karen.miller@example.com,AZ,63,Senior,3.0,Average
+CUST810,Jennifer Johnson,jennifer.johnson@example.com,OH,33,Adult,3.0,Average
+CUST505,Daniel Smith,daniel.smith@example.com,FL,65,Senior,3.0,Average
+CUST465,Karen Thomas,karen.thomas@example.com,TX,57,Middle Age,4.0,Good
+CUST597,Sarah Miller,sarah.miller@example.com,NC,25,Young Adult,1.5,Poor
+CUST459,Jessica Brown,jessica.brown@example.com,MI,23,Young Adult,4.5,Excellent
+CUST584,Barbara White,barbara.white@example.com,TN,34,Adult,1.5,Poor
+CUST950,Patricia Lee,patricia.lee@example.com,NY,20,Young Adult,3.5,Good
+CUST396,Lisa Jones,lisa.jones@example.com,PA,24,Young Adult,5.0,Excellent
+CUST272,Lisa Davis,lisa.davis@example.com,PA,26,Young Adult,3.0,Average
+CUST699,David Lewis,david.lewis@example.com,IN,66,Senior,3.5,Good
+CUST350,James Thomas,james.thomas@example.com,OH,47,Middle Age,3.0,Average
+CUST184,Barbara Jones,barbara.jones@example.com,IN,67,Senior,2.0,Poor
+CUST102,Linda Taylor,linda.taylor@example.com,WA,40,Adult,2.5,Average
+CUST161,Robert Jackson,robert.jackson@example.com,IL,18,Teen,2.5,Average
+CUST480,Emma Robinson,emma.robinson@example.com,WI,64,Senior,1.0,Poor
